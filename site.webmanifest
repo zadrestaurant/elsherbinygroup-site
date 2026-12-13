@@ -1,0 +1,12 @@
+{
+  "name": "Elsherbiny Group",
+  "short_name": "Elsherbiny",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F2F1EB",
+  "theme_color": "#0A1D23",
+  "icons": [
+    {"src": "/favicon-180.png", "sizes": "180x180", "type": "image/png"},
+    {"src": "/favicon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}
+  ]
+}
